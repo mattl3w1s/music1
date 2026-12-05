@@ -1,0 +1,21 @@
+[tools]
+node = "22"
+uv = "latest"
+[env]
+_.file = ".env"
+[tasks.setup]
+run = "npm install"
+[tasks.start]
+run = "bash scripts/control.sh start"
+[tasks.stop]
+run = "bash scripts/control.sh stop"
+[tasks.status]
+run = "bash scripts/control.sh status"
+[tasks.local]
+run = "bash projects/ace-step/local.sh"
+[tasks.pi]
+run = "npx --no-install pi"
+[tasks.cover]
+run = "bash scripts/control.sh cover"
+[tasks.pull]
+run = "bash scripts/control.sh pull"
