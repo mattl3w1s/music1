@@ -1,0 +1,7 @@
+{
+  "name": "music1",
+  "private": true,
+  "dependencies": {
+    "@mariozechner/pi-coding-agent": "latest"
+  }
+}
