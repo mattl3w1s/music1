@@ -6,4 +6,4 @@ command -v uv >/dev/null || { curl -LsSf https://astral.sh/uv/install.sh | sh; e
 cd ace-step
 uv sync
 # Keep UI on loopback; access via SSH forward.
-exec uv run acestep --help
+echo 'ACE-Step installed. Run mise ui ace to launch.'
