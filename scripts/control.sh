@@ -20,9 +20,10 @@ case "$cmd" in
  input="$1"; lyrics="$2"; tags="$3"; output="$4"; seed="$5"
  [[ -f "$input" && -f "$lyrics" && -f "$tags" && "$seed" =~ ^[0-9]+$ && ! -e "$output" ]] || exit 2
  : "${host:?Set SSH host}"
+ ext="${input##*.}"; [[ "$ext" =~ ^(wav|mp3|flac|m4a|ogg)$ ]] || exit 2
  job="$(date -u +%Y%m%dT%H%M%S)-$RANDOM"; dir="/workspace/music1/$job"
  remote "umask 077; mkdir -p '$dir'"
- scp "${scpargs[@]}" "$input" "$host:$dir/reference.${input##*.}"
+ scp "${scpargs[@]}" "$input" "$host:$dir/reference.$ext"
  scp "${scpargs[@]}" "$lyrics" "$host:$dir/lyrics.txt"
  scp "${scpargs[@]}" "$tags" "$host:$dir/tags.txt"
  # Restrict filename extension before building remote command.
