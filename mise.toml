@@ -19,3 +19,9 @@ run = "npx --no-install pi"
 run = "bash scripts/control.sh cover"
 [tasks.pull]
 run = "bash scripts/control.sh pull"
+[tasks.bootstrap]
+run = "bash scripts/control.sh bootstrap"
+[tasks.ui]
+run = "bash scripts/control.sh ui"
+[tasks.tunnel]
+run = "bash scripts/control.sh tunnel"
