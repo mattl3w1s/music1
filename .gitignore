@@ -1,0 +1,12 @@
+.env
+.state/
+.vendor/
+inputs/
+outputs/
+node_modules/
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.safetensors
+*.ckpt
